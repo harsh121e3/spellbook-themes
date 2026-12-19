@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-20",
+  "themes": [
+    {
+      "id": "crimson-devil-union",
+      "name": "Crimson Devil Union",
+      "subtitle": "Ash-blond knight with Shadow Dragon familiar & Turbo Devil Awakening",
+      "author": "harsh121e3",
+      "tags": ["dark", "awakened", "fantasy", "embers"],
+      "mode": "dark",
+      "accent": "#EF233C",
+      "secondary": "#F59E0B",
+      "bg_base": "#09060A",
+      "bg_surface": "#150D12",
+      "familiar": "dragon",
+      "has_overdrive": true,
+      "size_kb": 2,
+      "download_url": "https://raw.githubusercontent.com/harsh121e3/spellbook-themes/main/themes/crimson-devil-union.spelltheme.json"
+    },
+    {
+      "id": "cyber-neon-ronin",
+      "name": "Cyber Neon Ronin",
+      "subtitle": "Sharp cyber-deck with Holo-Drone familiar & magenta Katana overdrive",
+      "author": "harsh121e3",
+      "tags": ["dark", "cyber", "awakened", "sharp"],
+      "mode": "dark",
+      "accent": "#00F0FF",
+      "secondary": "#FF2A85",
+      "bg_base": "#070A12",
+      "bg_surface": "#0F1624",
+      "familiar": "drone",
+      "has_overdrive": true,
+      "size_kb": 2,
+      "download_url": "https://raw.githubusercontent.com/harsh121e3/spellbook-themes/main/themes/cyber-neon-ronin.spelltheme.json"
+    },
+    {
+      "id": "solar-monarch",
+      "name": "Solar Monarch",
+      "subtitle": "Frosted twilight gold with Spirit Fox familiar & Celestial Ascended form",
+      "author": "harsh121e3",
+      "tags": ["dark", "glass", "awakened", "gold"],
+      "mode": "dark",
+      "accent": "#F5B841",
+      "secondary": "#A78BFA",
+      "bg_base": "#0D0A14",
+      "bg_surface": "#1A1426",
+      "familiar": "fox",
+      "has_overdrive": true,
+      "size_kb": 2,
+      "download_url": "https://raw.githubusercontent.com/harsh121e3/spellbook-themes/main/themes/solar-monarch.spelltheme.json"
+    },
+    {
+      "id": "obsidian-minimal",
+      "name": "Obsidian Minimal",
+      "subtitle": "Distraction-free slate dark with Sleepy Archmage & Arcane Wisp familiar",
+      "author": "harsh121e3",
+      "tags": ["dark", "minimal", "awakened", "clean"],
+      "mode": "dark",
+      "accent": "#60A5FA",
+      "secondary": "#34D399",
+      "bg_base": "#0A0D12",
+      "bg_surface": "#121721",
+      "familiar": "wisp",
+      "has_overdrive": true,
+      "size_kb": 2,
+      "download_url": "https://raw.githubusercontent.com/harsh121e3/spellbook-themes/main/themes/obsidian-minimal.spelltheme.json"
+    }
+  ]
+}
